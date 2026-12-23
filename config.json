@@ -1,0 +1,116 @@
+{
+  "project_name": "en4-hk1-review",
+  "approved": true,
+  "approved_date": "2026-12-22",
+  "privacy": {
+    "no_child_real_name_in_public_ui_or_filenames": true,
+    "display_nickname": "bạn nhỏ",
+    "character_rename_map": {
+      "van_curious.png": "assets/char/char_curious.png",
+      "van_thinking.png": "assets/char/char_thinking.png",
+      "van_happy.png": "assets/char/char_happy.png"
+    },
+    "ignore_zip_files": [
+      "Vụ 7. Hướng dẫn công tác năm 2027.doc",
+      "Dự thảo VKSTC hướng dẫn BLHS TTHS.pdf",
+      "Dự thảo TATC hướng dẫn BLHS TTHS.pdf",
+      "KV4_CV thinh thi.pdf"
+    ]
+  },
+  "tts": {
+    "model": "gemini-3.1-flash-tts-preview",
+    "pause_tag": "[long pause]",
+    "note": "Kiem tra tai lieu Google AI Studio hien hanh truoc khi chay: neu dung model moi hon (vi du 3.8), cap nhat model va pause_tag theo cu phap ngoac nhon tuong ung.",
+    "voice_vi": "Sulafat",
+    "voice_en": "Puck",
+    "voice_en_fallback": "Kore",
+    "pretest_en_ids": [
+      "EN-05",
+      "EN-23"
+    ],
+    "silence_detect_noise_db": -38,
+    "silence_detect_min_sec": 0.9,
+    "target_silence_between_items_sec": 1.5
+  },
+  "manim": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "frame_width": 16.0,
+    "frame_height": 9.0,
+    "font_primary": "Be Vietnam Pro",
+    "font_fallbacks": [
+      "Nunito",
+      "Segoe UI",
+      "Arial"
+    ],
+    "use_latex_for_vietnamese": false,
+    "colors": {
+      "bg_warm": "#FFF8EC",
+      "card_border": "#E5D5B8",
+      "blue_primary": "#2563EB",
+      "blue_light": "#DBEAFE",
+      "coral_orange": "#F97316",
+      "coral_light": "#FFEDD5",
+      "green_soft": "#16A34A",
+      "green_light": "#DCFCE7",
+      "purple_soft": "#7C3AED",
+      "purple_light": "#EDE9FE",
+      "yellow_highlight": "#FDE047",
+      "red_accent": "#DC2626",
+      "text_dark": "#1F2937"
+    },
+    "layout": {
+      "top_pill_center": [0.0, 3.78],
+      "top_pill_height": 0.7,
+      "stage_x_range": [-4.1, 7.2],
+      "stage_y_range": [-2.1, 3.1],
+      "avatar_anchor": [-5.95, -0.45],
+      "avatar_height": 3.1,
+      "avatar_breathe_amp": 0.04,
+      "avatar_breathe_freq": 3.2,
+      "subtitle_center": [0.0, -3.45],
+      "subtitle_max_width": 14.2,
+      "draft_alarm_mini_corner": [6.65, 3.72],
+      "draft_alarm_intro_sec": 5.5
+    }
+  },
+  "session": {
+    "target_duration_min": 40,
+    "screen_target": "1366x768_no_scroll",
+    "break_between_stages_sec": 120,
+    "mic_min_sec": 10,
+    "mic_max_sec": 25,
+    "mastery_loop": {
+      "hesitation_threshold_sec": 25,
+      "max_loops": 2,
+      "trigger_on": [
+        "wrong_answer",
+        "hint_used",
+        "hesitation_over_threshold"
+      ]
+    },
+    "celebration": {
+      "petal_count": 25,
+      "duration_sec": 3.5,
+      "loop": false,
+      "colors": [
+        "#FBCFE8",
+        "#FDE68A",
+        "#BFDBFE",
+        "#BBF7D0",
+        "#DDD6FE"
+      ]
+    }
+  },
+  "storage": {
+    "video_playback_location": "github_pages_relative_folder:/videos/",
+    "drive_folder_id": "REPLACE_WITH_YOUR_DRIVE_FOLDER_ID",
+    "apps_script_exec_url": "",
+    "access_key": "2026",
+    "sheet_name": "EN4_log",
+    "audio_subfolder_name": "EN4_recordings",
+    "video_backup_subfolder_name": "EN4_videos_backup",
+    "keep_drive_folder_private_when_using_execute_as_me": true
+  }
+}

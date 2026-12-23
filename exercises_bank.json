@@ -1,0 +1,177 @@
+{
+  "crop_map": [
+    {
+      "id": "ex1",
+      "source_img": "IMG_1797850832964_1797901094358.jpg",
+      "crop_box_pct": [0.08, 0.39, 0.87, 0.70],
+      "out": "assets/crops/ex1_look_and_write.png",
+      "note": "Ex 1 Look and write (8 la co + 8 tranh hoat dong/so 30, 45, 15)."
+    },
+    {
+      "id": "ex2_row",
+      "source_img": "IMG_1797850832964_1797901094358.jpg",
+      "crop_box_pct": [0.08, 0.69, 0.87, 0.88],
+      "out": "assets/crops/ex2_clocks_row.png",
+      "note": "Ex 2 Write the time - 4 dong ho kim (1-4)."
+    },
+    {
+      "id": "ex5_pics",
+      "source_img": "IMG_1797850833106_1797901094530.jpg",
+      "crop_box_pct": [0.58, 0.11, 0.87, 0.75],
+      "out": "assets/crops/ex5_pictures_a_h.png",
+      "note": "Ex 5 Read and match - 9 tranh a den i."
+    },
+    {
+      "id": "ex6_q1",
+      "source_img": "IMG_1797850833106_1797901094530.jpg",
+      "crop_box_pct": [0.12, 0.74, 0.88, 0.86],
+      "out": "assets/crops/ex6_q1.png",
+      "note": "Ex 6 cau 1 (She can roller skate)."
+    },
+    {
+      "id": "ex6_q2_5",
+      "source_img": "IMG_1797850833172_1797901094636.jpg",
+      "crop_box_pct": [0.27, 0.18, 0.81, 0.43],
+      "out": "assets/crops/ex6_q2_5.png",
+      "note": "Ex 6 cau 2-5 (LUU Y cau 2: nhan THANG 2 vs March -> bay Cross X; cau 4: sach Tieng Anh 4 + Lich su & Dia li 4)."
+    },
+    {
+      "id": "ex7_strip",
+      "source_img": "IMG_1797850833172_1797901094636.jpg",
+      "crop_box_pct": [0.11, 0.43, 0.83, 0.60],
+      "out": "assets/crops/ex7_words_strip.png",
+      "note": "Ex 7 Write the words - 4 anh; muc 3 tren ban in dung la 'ehnigsl' => English."
+    }
+  ],
+  "ex1_items": {
+    "flags": [
+      { "id": "EX1-F1", "answer": "Britain", "label": "Cờ 1" },
+      { "id": "EX1-F2", "answer": "Viet Nam", "label": "Cờ 2" },
+      { "id": "EX1-F3", "answer": "America", "label": "Cờ 3" },
+      { "id": "EX1-F4", "answer": "Australia", "label": "Cờ 4" },
+      { "id": "EX1-F5", "answer": "Singapore", "label": "Cờ 5" },
+      { "id": "EX1-F6", "answer": "Malaysia", "label": "Cờ 6" },
+      { "id": "EX1-F7", "answer": "Thailand", "label": "Cờ 7" },
+      { "id": "EX1-F8", "answer": "Japan", "label": "Cờ 8" }
+    ],
+    "routines": [
+      { "id": "EX1-R1", "answer": "get up", "accept": ["get up"], "label": "Hình 1 (thức dậy)" },
+      { "id": "EX1-R2", "answer": "have dinner", "accept": ["have dinner", "have lunch", "have breakfast"], "label": "Hình 2 (ăn cùng gia đình)" },
+      { "id": "EX1-R3", "answer": "chat with friends", "accept": ["chat with friends"], "label": "Hình 3 (trò chuyện)" },
+      { "id": "EX1-R4", "answer": "o'clock", "accept": ["o'clock", "oclock", "o’clock"], "label": "Hình 4 (giờ đúng)" },
+      { "id": "EX1-R5", "answer": "go to bed", "accept": ["go to bed"], "label": "Hình 5 (đi ngủ)" },
+      { "id": "EX1-R6", "answer": "thirty", "accept": ["thirty"], "label": "Hình 6 (số 30)" },
+      { "id": "EX1-R7", "answer": "forty-five", "accept": ["forty-five", "forty five"], "label": "Hình 7 (số 45)" },
+      { "id": "EX1-R8", "answer": "fifteen", "accept": ["fifteen"], "label": "Hình 8 (số 15)" }
+    ]
+  },
+  "ex2_clocks": [
+    { "id": "EX2-01", "label": "Đồng hồ 1", "time_num": "8:00", "answer": "It's eight o'clock.", "accept": ["eight o'clock", "8:00"] },
+    { "id": "EX2-02", "label": "Đồng hồ 2", "time_num": "2:30", "answer": "It's two thirty.", "accept": ["two thirty", "half past two", "2:30"] },
+    { "id": "EX2-03", "label": "Đồng hồ 3", "time_num": "7:45", "answer": "It's seven forty-five.", "accept": ["seven forty-five", "seven forty five", "7:45"] },
+    { "id": "EX2-04", "label": "Đồng hồ 4", "time_num": "12:00", "answer": "It's twelve o'clock.", "accept": ["twelve o'clock", "12:00"] }
+  ],
+  "ex3_reorder_12": [
+    { "id": "EX3-01", "lock": "in_on_at", "answer": "I have maths on Mondays and Wednesdays." },
+    { "id": "EX3-02", "lock": "in_on_at", "answer": "What do you do on Thursdays?" },
+    { "id": "EX3-03", "lock": "in_on_at", "answer": "What day is it today?" },
+    { "id": "EX3-04", "lock": "in_on_at", "answer": "When is your birthday?" },
+    { "id": "EX3-05", "lock": "in_on_at", "answer": "My birthday is in August." },
+    { "id": "EX3-06", "lock": "there_is_are", "answer": "There are three buildings at my school." },
+    { "id": "EX3-07", "lock": "eat_drink_can_but", "answer": "Can you ride a horse?" },
+    { "id": "EX3-08", "lock": "in_on_at", "answer": "I play the piano on Tuesdays." },
+    { "id": "EX3-09", "lock": "in_on_at", "answer": "Is your sports day in May?" },
+    { "id": "EX3-10", "lock": "in_on_at", "answer": "I have breakfast at 7 o'clock." },
+    { "id": "EX3-11", "lock": "subjects_jobs", "answer": "I like music because I want to be a singer." },
+    { "id": "EX3-12", "lock": "in_on_at", "answer": "What time do you go to school?" }
+  ],
+  "ex4_templates": {
+    "a": {
+      "title": "Vé mời sinh nhật của mình",
+      "template": "I am (1) [name]. I am (2) [age] years old. My birthday is in (3) [month]. I want some (4) [food] and (5) [drink] at my party because they are my favourite (6) food and (7) drink.",
+      "note": "KHONG nhap ten that neu chia se link public."
+    },
+    "b": {
+      "title": "Thẻ học sinh giới thiệu trường",
+      "template": "Hello, my name is Linh. I am from (1) Viet Nam. I am (2) [age] years old. I'm a pupil at Le Quy Don primary school. It's in the (3) [city/town/village/mountains]. I go to school from Mondays to Fridays. I have many subjects at school but I like (4) [subject] very much because I want to be a/an (5) [job]. I love my school, teachers and friends.",
+      "note": "Tren ban in mau ten la Linh; xac nhan cuoi cau sau 'to' la Fridays."
+    }
+  },
+  "ex5_match_9": [
+    { "id": "EX5-01", "text": "1. What's your favourite subject? — It's art.", "answer": "b", "lock": "subjects_jobs" },
+    { "id": "EX5-02", "text": "2. Our Sports Day is in October.", "answer": "i", "lock": "in_on_at" },
+    { "id": "EX5-03", "text": "3. I go to school at one fifteen.", "answer": "e", "lock": "in_on_at" },
+    { "id": "EX5-04", "text": "4. I want some grapes at my birthday party.", "answer": "a", "lock": "eat_drink_can_but" },
+    { "id": "EX5-05", "text": "5. My school is in the village.", "answer": "h", "lock": "there_is_are" },
+    { "id": "EX5-06", "text": "6. She is from Japan.", "answer": "g", "lock": "past_gate" },
+    { "id": "EX5-07", "text": "7. Today is Thursday.", "answer": "c", "lock": "in_on_at" },
+    { "id": "EX5-08", "text": "8. He can't play badminton but he can roller skate.", "answer": "d", "lock": "eat_drink_can_but" },
+    { "id": "EX5-09", "text": "9. I have science on Wednesdays and Fridays.", "answer": "f", "lock": "in_on_at" }
+  ],
+  "ex6_tick_cross_5": [
+    { "id": "EX6-01", "text": "1. She can roller skate.", "answer": "tick", "lock": "eat_drink_can_but", "explain": "Tranh bé gái trượt patin -> đúng (✓)." },
+    { "id": "EX6-02", "text": "2. When's your birthday? — It's in March.", "answer": "cross", "lock": "in_on_at", "explain": "Bẫy! Tranh ghi THÁNG 2 (February) ≠ March -> sai (✗)." },
+    { "id": "EX6-03", "text": "3. Hello, my name's Mary. I'm from America.", "answer": "tick", "lock": "past_gate", "explain": "Lá cờ nước Mỹ (America) -> đúng (✓)." },
+    { "id": "EX6-04", "text": "4. What subjects do you have today? — I have history, art and music.", "answer": "cross", "lock": "subjects_jobs", "explain": "Tranh là sách Tiếng Anh 4 + Lịch sử & Địa lí 4, không có art/music -> sai (✗)." },
+    { "id": "EX6-05", "text": "5. At the weekend, I stay at home. I listen to music on Sundays.", "answer": "tick", "lock": "in_on_at", "explain": "Tranh bạn đeo tai nghe nghe nhạc -> đúng (✓)." }
+  ],
+  "ex7_unscramble": [
+    { "id": "EX7-01", "scrambled": "ayimlasa", "answer": "Malaysia", "chunks": ["Ma", "lay", "sia"], "verify_print": false },
+    { "id": "EX7-02", "scrambled": "ewdensady", "answer": "Wednesday", "chunks": ["Wed", "nes", "day"], "verify_print": false },
+    { "id": "EX7-03", "scrambled": "ehnigsl", "answer": "English", "chunks": ["Eng", "lish"], "verify_print": false, "ocr_note": "Da doi chieu ban in goc: dung la 'ehnigsl' => English." },
+    { "id": "EX7-04", "scrambled": "pglyraodun", "answer": "playground", "chunks": ["play", "ground"], "verify_print": false }
+  ],
+  "mastery_loop_variants": {
+    "in_on_at": {
+      "review_clip": "V1_3",
+      "loop1": [
+        { "q": "My birthday is ___ September.", "options": ["in", "on", "at"], "answer": "in" },
+        { "q": "I play the guitar ___ Fridays.", "options": ["in", "on", "at"], "answer": "on" },
+        { "q": "I have dinner ___ 6:30.", "options": ["in", "on", "at"], "answer": "at" }
+      ],
+      "loop2": [
+        { "q": "Our sports day is ___ July.", "options": ["in", "on", "at"], "answer": "in" }
+      ]
+    },
+    "past_gate": {
+      "review_clip": "V2_3",
+      "loop1": [
+        { "q": "Were you at the campsite last weekend?", "options": ["Yes, I was.", "I was in London.", "I'm from Viet Nam."], "answer": "Yes, I was." },
+        { "q": "Where were you last summer?", "options": ["Yes, I was.", "I was in Sydney.", "I'm from Australia."], "answer": "I was in Sydney." }
+      ],
+      "loop2": [
+        { "q": "Where were you yesterday?", "options": ["I was at the beach.", "Yes, I am."], "answer": "I was at the beach." }
+      ]
+    },
+    "there_is_are": {
+      "review_clip": "V3_3",
+      "loop1": [
+        { "q": "There ___ one playground at my school.", "options": ["is", "are"], "answer": "is" },
+        { "q": "There are four ___ at my school.", "options": ["building", "buildings"], "answer": "buildings" }
+      ],
+      "loop2": [
+        { "q": "There ___ two computer rooms.", "options": ["is", "are"], "answer": "are" }
+      ]
+    },
+    "eat_drink_can_but": {
+      "review_clip": "V4_3",
+      "loop1": [
+        { "q": "What do you want to ___? — Some chips.", "options": ["eat", "drink"], "answer": "eat" },
+        { "q": "She can't swim, ___ she can draw a picture.", "options": ["and", "but"], "answer": "but" }
+      ],
+      "loop2": [
+        { "q": "What do you want to ___? — Some lemonade.", "options": ["eat", "drink"], "answer": "drink" }
+      ]
+    },
+    "subjects_jobs": {
+      "review_clip": "V5_3",
+      "loop1": [
+        { "q": "I like English because I want to be ___ English teacher.", "options": ["a", "an"], "answer": "an" },
+        { "q": "When do you have music? — ___ Mondays.", "options": ["On", "In", "At"], "answer": "On" }
+      ],
+      "loop2": [
+        { "q": "Why do you like art? — ___ I want to be a painter.", "options": ["Because", "When"], "answer": "Because" }
+      ]
+    }
+  }
+}

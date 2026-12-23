@@ -1,0 +1,16 @@
+raw_worksheets/
+tts_raw/
+media/
+.env
+qa_crops_sheet.png
+*.zip
+__pycache__/
+*.pyc
+audio_clips/*.wav
+audio_clips/qa_audio_report.csv
+manim_scenes/
+crop_worksheets.py
+cut_tts_batch.py
+generate_tts_gemini.py
+render_all_videos.py
+config.example.json

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn tập Tiếng Anh 4 — Học kì 1</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- PIN / Access Gate -->
+  <div id="pin-gate" class="overlay-modal">
+    <div class="pin-card">
+      <img src="assets/char/char_curious.png" alt="Bạn đồng hành" class="pin-avatar" />
+      <h1>Ôn tập Tiếng Anh 4 · HK1</h1>
+      <p class="pin-sub">Nhập mã PIN để bắt đầu buổi ôn 40 phút nhé!</p>
+      <form id="pin-form" class="pin-form">
+        <input id="pin-input" type="password" inputmode="numeric" maxlength="16" placeholder="Mã PIN (mặc định: 2026)" autocomplete="off" />
+        <button type="submit" class="btn btn-primary btn-lg">Vào học ▶</button>
+      </form>
+      <p id="pin-error" class="pin-error hidden">Mã PIN chưa đúng. Thử lại nhé!</p>
+    </div>
+  </div>
+
+  <!-- Break 2-min Overlay -->
+  <div id="break-overlay" class="overlay-modal hidden">
+    <div class="break-card">
+      <img src="assets/char/char_happy.png" alt="Nghỉ mắt" class="break-avatar" />
+      <h2>Giờ nghỉ mắt 2 phút</h2>
+      <p>Nhìn ra xa 6 mét, uống một ngụm nước và vươn vai nhẹ nhé!</p>
+      <div id="break-timer" class="break-timer">02:00</div>
+      <button id="btn-end-break" class="btn btn-primary">Quay lại học ngay</button>
+    </div>
+  </div>
+
+  <!-- Image Zoom Modal (for worksheet crops) -->
+  <div id="zoom-modal" class="overlay-modal hidden">
+    <div class="zoom-card">
+      <button id="btn-close-zoom" class="btn btn-secondary zoom-close">✕ Đóng</button>
+      <img id="zoom-img" src="" alt="Phóng to đề gốc" />
+    </div>
+  </div>
+
+  <!-- Main 1-screen App Shell (100vw x 100vh, no scroll) -->
+  <div id="app" class="app-shell">
+    <!-- Top Bar (~8%) -->
+    <header class="top-bar">
+      <div class="stage-nav" role="tablist" aria-label="Các chặng học">
+        <button class="stage-btn" data-stage="1">1. Hộp In/On/At</button>
+        <button class="stage-btn" data-stage="2">2. Ga &amp; Khay đếm</button>
+        <button class="stage-btn" data-stage="3">3. Tiệc &amp; Ước mơ</button>
+        <button class="stage-btn" data-stage="4">4. Đề gốc &amp; Lặp</button>
+      </div>
+      <div class="progress-dots" id="progress-dots" title="Tiến độ các bước"></div>
+      <div class="top-right">
+        <div class="clock-pill" id="session-timer">40:00</div>
+        <button id="btn-break" class="btn btn-soft btn-sm">Nghỉ 2'</button>
+        <div class="sync-pill" id="sync-status" title="Trạng thái đồng bộ dữ liệu">
+          <span class="dot dot-local"></span>
+          <span id="sync-text">Lưu tạm</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content (~82%) -->
+    <main class="main-grid">
+      <!-- Left Stage (~72%) -->
+      <section class="left-stage" id="left-stage">
+        <div class="stage-header">
+          <span class="step-badge" id="step-badge">Chặng 1</span>
+          <h2 class="step-title" id="step-title">Đang tải bài học...</h2>
+          <span class="step-meta" id="step-meta"></span>
+        </div>
+        <div class="stage-body" id="stage-body"></div>
+      </section>
+
+      <!-- Right Sidebar (~28%) -->
+      <aside class="right-panel">
+        <div class="avatar-card">
+          <img id="avatar-img" src="assets/char/char_curious.png" alt="Bạn đồng hành" class="avatar-img" />
+        </div>
+
+        <div class="draft-card" id="draft-card">
+          <div class="draft-header">
+            <span class="warn-icon">⚠</span>
+            <strong>Biển báo NHÁP</strong>
+          </div>
+          <label class="draft-check">
+            <input type="checkbox" id="draft-checkbox" />
+            <span>Con đã làm nháp ra giấy rồi</span>
+          </label>
+          <p class="draft-note" id="draft-note">Bắt buộc tick trước khi nộp hoặc qua bước tiếp theo.</p>
+        </div>
+
+        <div class="hint-card hidden" id="hint-card">
+          <div class="hint-header">💡 Gợi ý nhỏ</div>
+          <p id="hint-text"></p>
+        </div>
+
+        <div class="mic-card" id="mic-card">
+          <div class="mic-header">
+            <span class="mic-title">🎙 Ba nhắn (Nhịp 4)</span>
+            <button id="btn-play-dad" class="btn btn-chip hidden">▶ Nghe ba</button>
+          </div>
+          <p id="dad-prompt-text" class="dad-prompt-text">Hoàn thành các thẻ trong chặng để mở ghi âm 10–25 giây.</p>
+          <div class="mic-controls">
+            <button id="btn-mic-start" class="btn btn-danger btn-sm">🎙 Ghi âm</button>
+            <button id="btn-mic-stop" class="btn btn-secondary btn-sm hidden">⏹ Dừng (<span id="mic-timer">0</span>s)</button>
+            <span id="mic-status" class="mic-status"></span>
+          </div>
+          <audio id="mic-playback" controls class="mic-playback hidden"></audio>
+          <button id="btn-mic-send" class="btn btn-success btn-sm hidden">✓ Xác nhận lưu ghi âm</button>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Bottom Bar (~10%) -->
+    <footer class="bottom-bar">
+      <div class="bottom-left">
+        <button id="btn-prev" class="btn btn-secondary">◀ Xem lại</button>
+        <button id="btn-pause" class="btn btn-secondary">⏸ Tạm dừng</button>
+      </div>
+      <div class="bottom-center" id="bottom-feedback"></div>
+      <div class="bottom-right">
+        <button id="btn-hint" class="btn btn-warning">💡 Gợi ý</button>
+        <button id="btn-next" class="btn btn-primary">Tiếp tục ▶</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Confetti / Petal container (25 petals, 3.5s, no loop) -->
+  <div id="petal-layer" class="petal-layer hidden" aria-hidden="true"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

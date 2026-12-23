@@ -1,0 +1,791 @@
+{
+  "version": "v2.0",
+  "counts": {
+    "VI": 42,
+    "EN": 30,
+    "DAD": 4
+  },
+  "batches": {
+    "batch_vi_1": {
+      "voice": "Sulafat",
+      "lang": "vi-VN",
+      "style_instruction": "Đọc tiếng Việt bằng giọng nữ ấm áp, tốc độ chậm vừa phải khoảng 2.0-2.2 tiếng/giây như người bạn đồng hành tiểu học. Không đọc số thứ tự hay ký hiệu. Để khoảng lặng sạch 1.5 giây giữa mỗi đoạn.",
+      "raw_wav": "tts_raw/batch_vi_1.wav",
+      "ids": [
+        "VI-01",
+        "VI-02",
+        "VI-03",
+        "VI-04",
+        "VI-05",
+        "VI-06",
+        "VI-07",
+        "VI-08",
+        "VI-09",
+        "VI-10",
+        "VI-11",
+        "VI-12",
+        "VI-13",
+        "VI-14",
+        "VI-15",
+        "VI-16",
+        "VI-17",
+        "VI-18",
+        "VI-19",
+        "VI-20"
+      ]
+    },
+    "batch_vi_2": {
+      "voice": "Sulafat",
+      "lang": "vi-VN",
+      "style_instruction": "Đọc tiếng Việt bằng giọng nữ ấm áp, tốc độ chậm vừa phải khoảng 2.0-2.2 tiếng/giây. Không đọc số thứ tự hay ký hiệu. Để khoảng lặng sạch 1.5 giây giữa mỗi đoạn.",
+      "raw_wav": "tts_raw/batch_vi_2.wav",
+      "ids": [
+        "VI-21",
+        "VI-22",
+        "VI-23",
+        "VI-24",
+        "VI-25",
+        "VI-26",
+        "VI-27",
+        "VI-28",
+        "VI-29",
+        "VI-30",
+        "VI-31",
+        "VI-32",
+        "VI-33",
+        "VI-34",
+        "VI-35",
+        "VI-36",
+        "VI-37",
+        "VI-38",
+        "VI-39",
+        "VI-40",
+        "VI-41",
+        "VI-42"
+      ]
+    },
+    "batch_en_1": {
+      "voice": "Puck",
+      "fallback_voice": "Kore",
+      "lang": "en-US",
+      "pretest_ids_first": [
+        "EN-05",
+        "EN-23"
+      ],
+      "style_instruction": "Speak clear, slow elementary-school English with crisp final consonants (/t/, /s/, /d/). Do not rush. Leave a clean 1.5-second silence between items. Do not read item numbers.",
+      "raw_wav": "tts_raw/batch_en_1.wav",
+      "ids": [
+        "EN-01",
+        "EN-02",
+        "EN-03",
+        "EN-04",
+        "EN-05",
+        "EN-06",
+        "EN-07",
+        "EN-08",
+        "EN-09",
+        "EN-10",
+        "EN-11",
+        "EN-12",
+        "EN-13",
+        "EN-14",
+        "EN-15",
+        "EN-16",
+        "EN-17",
+        "EN-18",
+        "EN-19",
+        "EN-20",
+        "EN-21",
+        "EN-22",
+        "EN-23",
+        "EN-24",
+        "EN-25",
+        "EN-26",
+        "EN-27",
+        "EN-28",
+        "EN-29",
+        "EN-30"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "VI-01",
+      "batch": "batch_vi_1",
+      "lang": "vi",
+      "text": "Khoan đã nào! Lấy giấy bút làm nháp trước đã rồi hãy bấm tiếp nhé!",
+      "clip": "V1_1A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-02",
+      "batch": "batch_vi_1",
+      "lang": "vi",
+      "text": "Có một chuyện lạ lắm nha! Ở hai cụm tiếng Anh trên màn hình, người viết đã ghép nhầm chữ nhỏ đứng trước thứ và tháng đấy. Bạn nghe thử hai cụm sai này xem nhé!",
+      "clip": "V1_1A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-03",
+      "batch": "batch_vi_1",
+      "lang": "vi",
+      "text": "Đố bạn biết, vì sao tháng, thứ và giờ lại không dùng chung một chữ nhỏ? Dừng lại tám giây, đoán trên giấy nháp nhé!",
+      "clip": "V1_1A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-04",
+      "batch": "batch_vi_1",
+      "lang": "vi",
+      "text": "Bí mật nằm ở độ dài thời gian đấy! Một ngày dài hơn một giờ, còn một tháng lại dài hơn một ngày.",
+      "clip": "V1_1B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-05",
+      "batch": "batch_vi_1",
+      "lang": "vi",
+      "text": "Ta có ba chiếc hộp lồng vào nhau nha. Hộp to nhất chứa cả một tháng ba mươi ngày. Hộp vừa chứa đúng một ngày trong tuần. Còn hộp nhỏ xíu chỉ chứa đúng một khoảnh khắc trên đồng hồ thôi!",
+      "clip": "V1_2A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-06",
+      "batch": "batch_vi_1",
+      "lang": "vi",
+      "text": "Giờ ba thẻ này đang lơ lửng trên không. Bạn hãy viết ra nháp xem từng thẻ rơi vào hộp nào rồi mới mở tiếp nhé!",
+      "clip": "V1_2A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-07",
+      "batch": "batch_vi_1",
+      "lang": "vi",
+      "text": "Xem nào! Tháng tám dài nhất, rơi gọn vào hộp to.",
+      "clip": "V1_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-08",
+      "batch": "batch_vi_1",
+      "lang": "vi",
+      "text": "Thứ năm có chữ ét ở cuối nghĩa là lặp lại mỗi tuần, rơi vào hộp vừa.",
+      "clip": "V1_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-09",
+      "batch": "batch_vi_1",
+      "lang": "vi",
+      "text": "Năm giờ bốn mươi lăm phút là một điểm giờ ngắn xíu, chui ngay vào hộp nhỏ.",
+      "clip": "V1_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-10",
+      "batch": "batch_vi_1",
+      "lang": "vi",
+      "text": "Nhớ gọn ba chiếc hộp nhé. Khi thấy tháng thì chọn hộp to. Khi thấy thứ hoặc ngày thì chọn hộp vừa. Khi thấy giờ đồng hồ thì chọn hộp nhỏ.",
+      "clip": "V1_3",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-11",
+      "batch": "batch_vi_1",
+      "lang": "vi",
+      "text": "Thêm một mẹo nhỏ nè. Thấy câu hỏi khi nào là đang hỏi tháng hoặc thứ. Thấy hỏi mấy giờ là đi tìm hộp nhỏ có chữ giờ nhé!",
+      "clip": "V1_3",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-12",
+      "batch": "batch_vi_1",
+      "lang": "vi",
+      "text": "Khoan bấm lụi nha! Ghi câu trả lời ra giấy nháp trước nào!",
+      "clip": "V2_1A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-13",
+      "batch": "batch_vi_1",
+      "lang": "vi",
+      "text": "Có bạn vừa nghe câu hỏi về mùa hè năm ngoái, liền nhanh miệng đáp, tớ đến từ Luân Đôn! Nghe có gì sai sai không ta? Dừng tám giây suy nghĩ và ghi ra nháp nhé!",
+      "clip": "V2_1A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-14",
+      "batch": "batch_vi_1",
+      "lang": "vi",
+      "text": "À ha! Quê quán là chuyện bình thường hôm nay. Còn mùa hè năm ngoái là chuyện đã qua rồi, nên đoàn tàu phải chạy lùi về ga quá khứ!",
+      "clip": "V2_1B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-15",
+      "batch": "batch_vi_1",
+      "lang": "vi",
+      "text": "Nhìn thanh ray nhé. Bên phải là ga hôm nay, dùng cho quê quán và vị trí trường học. Khi thấy từ khóa chuyện đã qua bật sáng, đoàn tàu kéo cần gạt lùi sang ga bên trái! Ở ga quá khứ có hai cổng vé khác hẳn nhau.",
+      "clip": "V2_2A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-16",
+      "batch": "batch_vi_1",
+      "lang": "vi",
+      "text": "Bạn hãy nhìn kỹ hai câu này trên màn hình rồi đoán xem cổng nào trả lời Có hoặc Không, cổng nào trả lời nơi chốn nhé!",
+      "clip": "V2_2A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-17",
+      "batch": "batch_vi_1",
+      "lang": "vi",
+      "text": "Cổng bắt đầu bằng động từ quá khứ là hỏi để xác nhận, chỉ trả lời Có hoặc Không.",
+      "clip": "V2_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-18",
+      "batch": "batch_vi_1",
+      "lang": "vi",
+      "text": "Còn cổng bắt đầu bằng từ hỏi ở đâu thì phải mở bản đồ, kể tên thành phố hoặc nơi mình đã đến.",
+      "clip": "V2_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-19",
+      "batch": "batch_vi_1",
+      "lang": "vi",
+      "text": "Nhớ bốn đất nước và bốn thành phố thật quen này nhé!",
+      "clip": "V2_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-20",
+      "batch": "batch_vi_1",
+      "lang": "vi",
+      "text": "Nhớ nhé! Khi thấy các từ như cuối tuần trước, mùa hè năm ngoái là chuyện đã qua, đoàn tàu lùi về ga quá khứ. Còn khi hỏi quê quán hay vị trí trường hiện tại, ta đứng ở ga hôm nay. Đọc kỹ đầu câu xem có từ hỏi ở đâu hay không nhé!",
+      "clip": "V2_3",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-21",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Nhắc nhẹ nè! Đếm kỹ trên giấy nháp rồi mới bấm tiếp nhé!",
+      "clip": "V3_1A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-22",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Chuyện gì kỳ lạ ở câu này nhỉ? Có bạn viết, có một cái sân chơi lại có chữ ét, còn có ba tòa nhà lại thiếu mất chữ ét! Bạn tìm ra hai chỗ ngược nhau chưa? Tám giây nha!",
+      "clip": "V3_1A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-23",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Chỉ cần nhìn số lượng ô trên khay đếm thôi là hết nhầm ngay!",
+      "clip": "V3_1B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-24",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Bên trái là khay một ô duy nhất, không có đuôi ét. Bên phải là khay từ hai ô trở lên. Bạn đoán xem tòa nhà và phòng tin học có mấy cái thì mọc thêm đuôi gì nhé!",
+      "clip": "V3_2A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-25",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Đúng rồi! Đếm thấy một thì dùng mẫu số ít, giữ nguyên từ gốc. Đếm thấy hai, ba trở lên thì dùng mẫu số nhiều và gắn thêm đuôi ét màu cam vào cuối từ!",
+      "clip": "V3_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-26",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Nhớ gọn nhé. Một ô đi với câu số ít. Nhiều ô đi với câu số nhiều có đuôi ét. Còn hỏi trường ở đâu thì chọn trong bốn nơi: thành phố, thị trấn, làng quê, vùng núi.",
+      "clip": "V3_3",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-27",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Lấy giấy nháp chia làm hai cột trước khi xem tiếp nha!",
+      "clip": "V4_1A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-28",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Ở bữa tiệc sinh nhật có mứt dâu, nho và nước chanh. Mứt thì mềm mềm, vậy mình bỏ mứt vào đĩa ăn hay bỏ vào cốc uống? Đoán thử tám giây rồi ghi nháp nhé!",
+      "clip": "V4_1A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-29",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Tuy mứt mềm nhưng mình vẫn xúc ăn chứ không uống ừng ực như nước đâu! Chia tiệc thành hai ngăn rõ rệt là không bao giờ lẫn.",
+      "clip": "V4_1B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-30",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Ngăn trái là đĩa và nĩa dành cho món ăn. Ngăn phải là cốc và ống hút dành cho đồ uống. Sang trò thứ hai là chiếc gương và đường ray bẻ lái! Hỏi về bạn ấy nam hay bạn ấy nữ thì soi gương giữ nguyên từ chỉ người. Riêng gặp chữ nhưng là đường ray bẻ ngoặt, đổi ngược giữa làm được và không làm được!",
+      "clip": "V4_2A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-31",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Bạn viết nháp thử nhé. Nếu đầu câu nói bạn ấy không biết chơi cầu lông, sau chữ nhưng phải đi với dấu tích xanh hay dấu chéo đỏ?",
+      "clip": "V4_2A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-32",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Mâm tiệc khóa lại như sau.",
+      "clip": "V4_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-33",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Còn trên đường ray, gặp chữ nhưng là đổi chiều ngay! Hỏi có thể làm gì thì soi gương giữ nguyên chủ ngữ nhé.",
+      "clip": "V4_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-34",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Ba mẹo bỏ túi nè. Đĩa là ăn, cốc là uống. Hỏi anh ấy, cô ấy thì trả lời giữ nguyên anh ấy, cô ấy. Gặp chữ nhưng là bẻ lái sang điều ngược lại!",
+      "clip": "V4_3",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-35",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Dừng tay một chút! Ghi câu trả lời vào giấy nháp trước nhé!",
+      "clip": "V5_1A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-36",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Có hai câu hỏi gần giống nhau dễ bị đánh lừa lắm: câu hỏi hôm nay học môn gì, và câu hỏi khi nào học môn toán. Theo bạn câu nào mở cặp sách, câu nào mở tờ lịch? Suy nghĩ tám giây nhé!",
+      "clip": "V5_1A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-37",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Cặp sách đi với tên môn học, còn tờ lịch quay về hộp vừa có thứ lặp lại hàng tuần đấy!",
+      "clip": "V5_1B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-38",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Bây giờ nhìn đường ống ba toa ước mơ nè. Toa một là môn học yêu thích. Đi qua kính lúp hỏi tại sao, sang toa hai nối bằng chữ bởi vì, rồi chảy thẳng tới toa ba là nghề nghiệp tương lai!",
+      "clip": "V5_2A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-39",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Có một nghề rất đặc biệt bắt đầu bằng chữ cái e nên từ đứng trước không phải chữ ơ thông thường. Bạn ghi ra nháp xem đó là nghề gì nhé!",
+      "clip": "V5_2A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-40",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Đáp án rơi xuống nè! Trước giáo viên tiếng Anh phải dùng chữ ân vì chữ cái đầu là nguyên âm!",
+      "clip": "V5_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-41",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Khi thấy hỏi môn học thì mở cặp kể tên môn. Khi thấy hỏi khi nào thì mở lịch dùng hộp vừa. Khi thấy hỏi tại sao thì luôn nối bằng chữ bởi vì và chọn đúng nghề tương ứng nhé!",
+      "clip": "V5_3",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "VI-42",
+      "batch": "batch_vi_2",
+      "lang": "vi",
+      "text": "Chuẩn bị sang phần điền thẻ sinh nhật và thẻ học sinh về chính mình. Nhớ nhìn kỹ các ô trống và làm bài tập vòng lặp thật vững nhé!",
+      "clip": "V5_3",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-01",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "in Monday.",
+      "clip": "V1_1A",
+      "intentional_error": true,
+      "pretest": false
+    },
+    {
+      "id": "EN-02",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "at May.",
+      "clip": "V1_1A",
+      "intentional_error": true,
+      "pretest": false
+    },
+    {
+      "id": "EN-03",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "in August. March. July. September. October.",
+      "clip": "V1_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-04",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "on Thursdays. on Tuesdays and Fridays.",
+      "clip": "V1_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-05",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "at five forty-five. at seven o'clock. at one fifteen.",
+      "clip": "V1_2B",
+      "intentional_error": false,
+      "pretest": true
+    },
+    {
+      "id": "EN-06",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "in, month. on, day. at, time.",
+      "clip": "V1_3",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-07",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "When is your birthday? It's in May.",
+      "clip": "V1_3",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-08",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "Where are you from? I'm from Viet Nam.",
+      "clip": "V2_2A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-09",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "last weekend. last summer.",
+      "clip": "V2_2A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-10",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "Were you at the zoo last weekend? Yes, I was. No, I wasn't.",
+      "clip": "V2_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-11",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "Where were you last summer? I was in London.",
+      "clip": "V2_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-12",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "Thailand. Bangkok. Australia. Sydney. Japan. Tokyo. Britain. London.",
+      "clip": "V2_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-13",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "at the beach. at the campsite. in the countryside.",
+      "clip": "V2_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-14",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "Where's he from? He's from Britain. Where's she from? She's from Japan.",
+      "clip": "V2_3",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-15",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "How many gardens are there at your school?",
+      "clip": "V3_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-16",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "There is one garden. There is one playground.",
+      "clip": "V3_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-17",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "There are two computer rooms. There are three buildings at my school.",
+      "clip": "V3_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-18",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "Where's your school? It's in the city. in the town. in the village. in the mountains.",
+      "clip": "V3_3",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-19",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "What do you want to eat? I want some grapes, some jam, and some chips.",
+      "clip": "V4_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-20",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "What do you want to drink? I want some juice, some lemonade, and some water.",
+      "clip": "V4_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-21",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "Can you play the guitar? Yes, I can. No, I can't.",
+      "clip": "V4_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-22",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "Can he ride a bike? Yes, he can. Can she draw a picture? No, she can't.",
+      "clip": "V4_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-23",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "He can't play badminton, but he can roller skate.",
+      "clip": "V4_2B",
+      "intentional_error": false,
+      "pretest": true
+    },
+    {
+      "id": "EN-24",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "play the piano. ride a horse. cook. swim.",
+      "clip": "V4_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-25",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "What subjects do you have today? I have English and maths.",
+      "clip": "V5_1B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-26",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "When do you have maths? I have it on Tuesdays and Fridays.",
+      "clip": "V5_1B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-27",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "What's your favourite subject? It's art.",
+      "clip": "V5_2A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-28",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "Why do you like art? Because I want to be a painter.",
+      "clip": "V5_2A",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-29",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "Music. A singer. Maths. A maths teacher. English. An English teacher.",
+      "clip": "V5_2B",
+      "intentional_error": false,
+      "pretest": false
+    },
+    {
+      "id": "EN-30",
+      "batch": "batch_en_1",
+      "lang": "en",
+      "text": "I like music because I want to be a singer.",
+      "clip": "V5_3",
+      "intentional_error": false,
+      "pretest": false
+    }
+  ],
+  "dad_human_voice": [
+    {
+      "id": "DAD-Q1",
+      "required": false,
+      "file": "audio_clips/DAD-Q1.m4a",
+      "stage": 1,
+      "fallback_text": "Ba nhắn: Con nói nhanh cho ba nghe, vì sao Mondays đi với on, còn May đi với in mà không đổi ngược lại?"
+    },
+    {
+      "id": "DAD-Q2",
+      "required": false,
+      "file": "audio_clips/DAD-Q2.m4a",
+      "stage": 2,
+      "fallback_text": "Ba nhắn: Con nói giúp ba 2 điều: khi thấy chữ last thì câu đổi sang từ nào, và khi có từ 2 cái trở lên phải thêm chữ gì ở cuối danh từ?"
+    },
+    {
+      "id": "DAD-Q3",
+      "required": false,
+      "file": "audio_clips/DAD-Q3.m4a",
+      "stage": 3,
+      "fallback_text": "Ba nhắn: Con giải thích nhanh: vì sao trước English teacher lại là an, và câu hỏi Why luôn đi với chữ gì ở câu trả lời?"
+    },
+    {
+      "id": "DAD-01_wish",
+      "required": true,
+      "file": "audio_clips/DAD-01_wish.m4a",
+      "stage": "END",
+      "fallback_text": "Chúc bạn nhỏ ôn thật nhẹ nhàng, vào phòng thi bình tĩnh, đọc kỹ từng từ khóa và làm bài thật tốt nhé!"
+    }
+  ]
+}

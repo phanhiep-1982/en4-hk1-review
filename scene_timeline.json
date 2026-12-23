@@ -1,0 +1,405 @@
+{
+  "videos": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5"
+  ],
+  "clips": [
+    {
+      "clip_id": "V1_1A",
+      "stage": 1,
+      "top_pill": "Bí ẩn 3 chữ nhỏ",
+      "avatar": "char_curious.png",
+      "draft_alarm": true,
+      "audio_seq": [
+        "VI-01",
+        "VI-02",
+        "EN-01",
+        "EN-02",
+        "VI-03"
+      ],
+      "pause_after_sec": 8,
+      "gate_after": {
+        "draft_required": true,
+        "hint": "So sánh độ dài giữa 1 giờ, 1 ngày và 1 tháng xem cái nào dài nhất."
+      }
+    },
+    {
+      "clip_id": "V1_1B",
+      "stage": 1,
+      "top_pill": "So độ dài thời gian",
+      "avatar": "char_happy.png",
+      "draft_alarm": false,
+      "audio_seq": [
+        "VI-04"
+      ],
+      "pause_after_sec": 0,
+      "gate_after": null
+    },
+    {
+      "clip_id": "V1_2A",
+      "stage": 1,
+      "top_pill": "3 chiếc hộp lồng nhau",
+      "avatar": "char_thinking.png",
+      "draft_alarm": false,
+      "audio_seq": [
+        "VI-05",
+        "VI-06"
+      ],
+      "pause_after_sec": 8,
+      "gate_after": {
+        "draft_required": true,
+        "interactive_predict": "drag_3_cards_to_boxes",
+        "cards": [
+          "August",
+          "Thursdays",
+          "5:45"
+        ]
+      }
+    },
+    {
+      "clip_id": "V1_2B",
+      "stage": 1,
+      "top_pill": "Thả thẻ đúng hộp",
+      "avatar": "char_happy.png",
+      "draft_alarm": false,
+      "audio_seq": [
+        "VI-07",
+        "EN-03",
+        "VI-08",
+        "EN-04",
+        "VI-09",
+        "EN-05"
+      ],
+      "pause_after_sec": 0,
+      "gate_after": null
+    },
+    {
+      "clip_id": "V1_3",
+      "stage": 1,
+      "top_pill": "Luật bỏ túi 3 hộp",
+      "avatar": "char_happy.png",
+      "draft_alarm": false,
+      "audio_seq": [
+        "VI-10",
+        "EN-06",
+        "VI-11",
+        "EN-07"
+      ],
+      "pause_after_sec": 0,
+      "gate_after": {
+        "next_action": "stage_1_quiz_and_mic"
+      }
+    },
+    {
+      "clip_id": "V2_1A",
+      "stage": 2,
+      "top_pill": "Sao nghe sai sai nhỉ?",
+      "avatar": "char_curious.png",
+      "draft_alarm": true,
+      "audio_seq": [
+        "VI-12",
+        "VI-13"
+      ],
+      "pause_after_sec": 8,
+      "gate_after": {
+        "draft_required": true,
+        "hint": "Mùa hè năm ngoái là chuyện hôm nay hay đã qua rồi?"
+      }
+    },
+    {
+      "clip_id": "V2_1B",
+      "stage": 2,
+      "top_pill": "Tàu lùi về quá khứ",
+      "avatar": "char_happy.png",
+      "draft_alarm": false,
+      "audio_seq": [
+        "VI-14"
+      ],
+      "pause_after_sec": 0,
+      "gate_after": null
+    },
+    {
+      "clip_id": "V2_2A",
+      "stage": 2,
+      "top_pill": "Hai cổng ga quá khứ",
+      "avatar": "char_thinking.png",
+      "draft_alarm": false,
+      "audio_seq": [
+        "VI-15",
+        "EN-08",
+        "EN-09",
+        "VI-16"
+      ],
+      "pause_after_sec": 8,
+      "gate_after": {
+        "draft_required": true,
+        "interactive_predict": "match_two_gates"
+      }
+    },
+    {
+      "clip_id": "V2_2B",
+      "stage": 2,
+      "top_pill": "Mở đúng cổng vé",
+      "avatar": "char_happy.png",
+      "draft_alarm": false,
+      "audio_seq": [
+        "VI-17",
+        "EN-10",
+        "VI-18",
+        "EN-11",
+        "VI-19",
+        "EN-12",
+        "EN-13"
+      ],
+      "pause_after_sec": 0,
+      "note": "Dung nhan '4 cap nuoc - thanh pho', KHONG dung chu 'Thu do' (Sydney khong phai thu do Uc).",
+      "gate_after": null
+    },
+    {
+      "clip_id": "V2_3",
+      "stage": 2,
+      "top_pill": "Chốt Ga Thời Gian",
+      "avatar": "char_happy.png",
+      "draft_alarm": false,
+      "audio_seq": [
+        "VI-20",
+        "EN-14"
+      ],
+      "pause_after_sec": 0,
+      "card_bullets": [
+        "Hôm nay (am/is/are): quê quán, vị trí trường",
+        "Chuyện đã qua (last weekend, last summer, yesterday) -> lùi was/were",
+        "Were...? -> Yes/No • Where were...? -> nơi chốn"
+      ],
+      "gate_after": null
+    },
+    {
+      "clip_id": "V3_1A",
+      "stage": 2,
+      "top_pill": "Thừa hay thiếu chữ S?",
+      "avatar": "char_curious.png",
+      "draft_alarm": true,
+      "audio_seq": [
+        "VI-21",
+        "VI-22"
+      ],
+      "pause_after_sec": 8,
+      "gate_after": {
+        "draft_required": true,
+        "hint": "Đếm xem có 1 cái hay từ 2 cái trở lên."
+      }
+    },
+    {
+      "clip_id": "V3_1B",
+      "stage": 2,
+      "top_pill": "Đặt vào khay đếm",
+      "avatar": "char_happy.png",
+      "draft_alarm": false,
+      "audio_seq": [
+        "VI-23"
+      ],
+      "pause_after_sec": 0,
+      "gate_after": null
+    },
+    {
+      "clip_id": "V3_2A",
+      "stage": 2,
+      "top_pill": "Đếm ô trên khay",
+      "avatar": "char_thinking.png",
+      "draft_alarm": false,
+      "audio_seq": [
+        "VI-24"
+      ],
+      "pause_after_sec": 8,
+      "gate_after": {
+        "draft_required": true,
+        "interactive_predict": "choose_singular_plural_s"
+      }
+    },
+    {
+      "clip_id": "V3_2B",
+      "stage": 2,
+      "top_pill": "Khóa đuôi S số nhiều",
+      "avatar": "char_happy.png",
+      "draft_alarm": false,
+      "audio_seq": [
+        "VI-25",
+        "EN-15",
+        "EN-16",
+        "EN-17"
+      ],
+      "pause_after_sec": 0,
+      "gate_after": null
+    },
+    {
+      "clip_id": "V3_3",
+      "stage": 2,
+      "top_pill": "Đếm & vị trí trường",
+      "avatar": "char_happy.png",
+      "draft_alarm": false,
+      "audio_seq": [
+        "VI-26",
+        "EN-18"
+      ],
+      "pause_after_sec": 0,
+      "gate_after": {
+        "next_action": "stage_2_quiz_and_mic"
+      }
+    },
+    {
+      "clip_id": "V4_1A",
+      "stage": 3,
+      "top_pill": "Mứt dâu: Ăn hay uống?",
+      "avatar": "char_curious.png",
+      "draft_alarm": true,
+      "audio_seq": [
+        "VI-27",
+        "VI-28"
+      ],
+      "pause_after_sec": 8,
+      "gate_after": {
+        "draft_required": true,
+        "hint": "Mứt xúc bằng thìa hay rót uống ừng ực?"
+      }
+    },
+    {
+      "clip_id": "V4_1B",
+      "stage": 3,
+      "top_pill": "Mứt vẫn dùng đĩa!",
+      "avatar": "char_happy.png",
+      "draft_alarm": false,
+      "audio_seq": [
+        "VI-29"
+      ],
+      "pause_after_sec": 0,
+      "gate_after": null
+    },
+    {
+      "clip_id": "V4_2A",
+      "stage": 3,
+      "top_pill": "Đĩa/Cốc & Ray bẻ lái",
+      "avatar": "char_thinking.png",
+      "draft_alarm": false,
+      "audio_seq": [
+        "VI-30",
+        "VI-31"
+      ],
+      "pause_after_sec": 8,
+      "gate_after": {
+        "draft_required": true,
+        "interactive_predict": "but_flip_sign"
+      }
+    },
+    {
+      "clip_id": "V4_2B",
+      "stage": 3,
+      "top_pill": "Gặp BUT là bẻ lái!",
+      "avatar": "char_happy.png",
+      "draft_alarm": false,
+      "audio_seq": [
+        "VI-32",
+        "EN-19",
+        "EN-20",
+        "VI-33",
+        "EN-21",
+        "EN-22",
+        "EN-23",
+        "EN-24"
+      ],
+      "pause_after_sec": 0,
+      "gate_after": null
+    },
+    {
+      "clip_id": "V4_3",
+      "stage": 3,
+      "top_pill": "3 mẹo tiệc & tài năng",
+      "avatar": "char_happy.png",
+      "draft_alarm": false,
+      "audio_seq": [
+        "VI-34"
+      ],
+      "pause_after_sec": 0,
+      "gate_after": null
+    },
+    {
+      "clip_id": "V5_1A",
+      "stage": 3,
+      "top_pill": "Mở cặp hay mở lịch?",
+      "avatar": "char_curious.png",
+      "draft_alarm": true,
+      "audio_seq": [
+        "VI-35",
+        "VI-36"
+      ],
+      "pause_after_sec": 8,
+      "gate_after": {
+        "draft_required": true,
+        "hint": "When nghĩa là khi nào — xem ở cặp sách hay tờ lịch?"
+      }
+    },
+    {
+      "clip_id": "V5_1B",
+      "stage": 3,
+      "top_pill": "Đúng cặp, đúng lịch",
+      "avatar": "char_happy.png",
+      "draft_alarm": false,
+      "audio_seq": [
+        "VI-37",
+        "EN-25",
+        "EN-26"
+      ],
+      "pause_after_sec": 0,
+      "gate_after": null
+    },
+    {
+      "clip_id": "V5_2A",
+      "stage": 3,
+      "top_pill": "Đường ống 3 toa",
+      "avatar": "char_thinking.png",
+      "draft_alarm": false,
+      "audio_seq": [
+        "VI-38",
+        "EN-27",
+        "EN-28",
+        "VI-39"
+      ],
+      "pause_after_sec": 8,
+      "gate_after": {
+        "draft_required": true,
+        "interactive_predict": "a_or_an_english_teacher"
+      }
+    },
+    {
+      "clip_id": "V5_2B",
+      "stage": 3,
+      "top_pill": "Lưu ý chữ 'an'!",
+      "avatar": "char_happy.png",
+      "draft_alarm": false,
+      "audio_seq": [
+        "VI-40",
+        "EN-29"
+      ],
+      "pause_after_sec": 0,
+      "gate_after": null
+    },
+    {
+      "clip_id": "V5_3",
+      "stage": 3,
+      "top_pill": "Chốt môn & ước mơ",
+      "avatar": "char_happy.png",
+      "draft_alarm": false,
+      "audio_seq": [
+        "VI-41",
+        "EN-30",
+        "VI-42"
+      ],
+      "pause_after_sec": 0,
+      "gate_after": {
+        "next_action": "ex4_cards_and_stage_3_mic"
+      }
+    }
+  ]
+}
